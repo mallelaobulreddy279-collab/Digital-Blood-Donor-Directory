@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipient Dashboard | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="recipient" data-role="recipient" data-active="dashboard">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<div class="page-title"><h1 class="h3">Recipient dashboard</h1><p class="text-muted mb-0">Track your requests and see donors who agreed to help.</p></div>
+<div class="row g-3 mb-3" id="rStats"></div>
+<div class="mb-3 d-flex flex-wrap gap-2"><a class="btn btn-primary" href="/recipient/create-request.html"><i class="fa-solid fa-droplet me-2"></i>New blood request</a><a class="btn btn-outline-primary" href="/search-donors.html"><i class="fa-solid fa-magnifying-glass me-2"></i>Search donors</a></div>
+<div class="row g-3"><div class="col-xl-7"><div class="card-soft table-card"><div class="p-3 border-bottom d-flex justify-content-between"><h5 class="mb-0">Recent requests</h5><a href="/recipient/my-requests.html">View all</a></div><div id="recentReq"></div></div></div>
+<div class="col-xl-5"><div class="card-soft table-card"><div class="p-3 border-bottom"><h5 class="mb-0">My contacts</h5></div><div id="myContacts"></div></div></div></div>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+<script src="/assets/js/pages/recipient-dashboard.js"></script>
+</body>
+</html>

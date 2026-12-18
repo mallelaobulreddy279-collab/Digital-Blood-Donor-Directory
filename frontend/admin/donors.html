@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manage Donors | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="admin" data-role="admin" data-active="donors">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<div class="page-title"><h1 class="h3">Manage donors</h1><p class="text-muted mb-0">Review eligibility, verify donations and activate or suspend accounts.</p></div>
+<div class="card-soft table-card"><form id="filters" class="p-3 border-bottom row g-2 align-items-end"><div class="col-md-3"><label class="form-label small mb-1" for="fQ">Name or email</label><input class="form-control form-control-sm" id="fQ" placeholder="Search…"></div>
+<div class="col-md-2"><label class="form-label small mb-1" for="fBlood">Blood group</label><select class="form-select form-select-sm" id="fBlood"></select></div>
+<div class="col-md-3"><label class="form-label small mb-1" for="fStatus">Contact status</label><select class="form-select form-select-sm" id="fStatus"><option value="">All</option><option value="available_for_contact">Available for contact</option><option value="temporarily_unavailable">Temporarily unavailable</option><option value="not_eligible_for_contact">Not eligible for contact</option></select></div>
+<div class="col-md-3"><label class="form-label small mb-1" for="fReview">Review status</label><select class="form-select form-select-sm" id="fReview"><option value="">All</option><option value="medically_cleared">Medically cleared</option><option value="under_eligibility_review">Under eligibility review</option><option value="not_eligible">Not eligible</option></select></div>
+<div class="col-md-1"><button class="btn btn-sm btn-primary w-100" type="submit">Go</button></div></form>
+<div id="body"></div><div class="p-3" id="pager"></div></div>
+<p class="small text-muted mt-2">Waiting period: <span id="rule">90</span> days since the last recorded donation (administrative filter, not a medical decision).</p>
+<div class="modal fade" id="reviewModal" tabindex="-1" aria-labelledby="mTitle" aria-hidden="true"><div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"><div class="modal-content">
+<div class="modal-header"><h5 class="modal-title" id="mTitle">Donor</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+<div class="modal-body"><div id="mInfo" class="mb-3"></div>
+<label class="form-label" for="mElig">Eligibility review outcome</label><select class="form-select mb-2" id="mElig"><option value="under_review">Under eligibility review</option><option value="medically_cleared">Medically cleared (after proper screening)</option><option value="not_eligible">Not eligible for contact</option></select>
+<div class="notice mb-3"><i class="fa-solid fa-triangle-exclamation"></i>Only record “Medically cleared” after an authorised medical professional has actually screened the donor. This tool records the outcome; it does not decide it.</div>
+<h6>Donation history</h6><div class="table-responsive"><table class="table table-sm"><thead><tr><th>Date</th><th>Location</th><th>Status</th><th></th></tr></thead><tbody id="mHist"></tbody></table></div></div>
+<div class="modal-footer"><button class="btn btn-light" data-bs-dismiss="modal" type="button">Close</button><button class="btn btn-primary" id="mSave" type="button">Save review</button></div></div></div></div>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+<script src="/assets/js/pages/admin-donors.js"></script>
+</body>
+</html>

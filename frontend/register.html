@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="auth">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<section class="auth-wrap"><div class="card-soft auth-card" style="max-width:720px"><h2 class="text-center mb-1">Create your account</h2><p class="text-center text-muted">Join as a donor or a recipient.</p>
+<div class="btn-group w-100 role-switch mb-4" role="group" aria-label="Account type"><button type="button" class="btn btn-primary" data-role="donor"><i class="fa-solid fa-hand-holding-droplet me-2"></i>I want to donate</button><button type="button" class="btn btn-outline-primary" data-role="recipient"><i class="fa-solid fa-truck-medical me-2"></i>I need blood</button></div>
+<div class="alert alert-danger d-none" id="formError" role="alert"></div>
+<form id="regForm" class="row g-3" novalidate>
+<div class="col-md-6"><label class="form-label" for="rName">Full name</label><input class="form-control" id="rName" required maxlength="100" autocomplete="name"></div>
+<div class="col-md-6"><label class="form-label" for="rPhone">Mobile number</label><input class="form-control" id="rPhone" required inputmode="numeric" placeholder="10-digit number" autocomplete="tel"></div>
+<div class="col-12"><label class="form-label" for="rEmail">Email</label><input type="email" class="form-control" id="rEmail" required autocomplete="email"></div>
+<div class="col-md-6"><label class="form-label" for="rPass">Password</label><input type="password" class="form-control" id="rPass" required minlength="8" autocomplete="new-password"><div class="form-text">8+ characters, with a letter and a number.</div></div>
+<div class="col-md-6"><label class="form-label" for="rPass2">Confirm password</label><input type="password" class="form-control" id="rPass2" required autocomplete="new-password"></div>
+<div class="row g-3 m-0 p-0" id="donorFields"><div class="col-12"><hr class="my-1"><h6 class="text-navy mb-0">Donor details</h6></div>
+<div class="col-md-6"><label class="form-label" for="rBlood">Blood group</label><select class="form-select" id="rBlood"></select></div>
+<div class="col-md-6"><label class="form-label" for="rLast">Last donation date <span class="text-muted fw-normal">(optional)</span></label><input type="date" class="form-control" id="rLast"></div>
+<div class="col-md-6"><label class="form-label" for="rState">State</label><select class="form-select" id="rState"><option value="">Loading…</option></select></div>
+<div class="col-md-6"><label class="form-label" for="rDistrict">District</label><select class="form-select" id="rDistrict" disabled><option value="">Select district</option></select></div>
+<div class="col-md-6"><label class="form-label" for="rCity">City</label><select class="form-select" id="rCity" disabled><option value="">Select city</option></select></div>
+<div class="col-md-6"><label class="form-label" for="rSector">Sector / neighbourhood</label><select class="form-select" id="rSector" disabled><option value="">Select sector</option></select></div>
+<div class="col-12"><div class="notice"><i class="fa-solid fa-circle-info"></i>New donor profiles start as “Under eligibility review”. Final eligibility always requires professional medical screening.</div></div></div>
+<div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="rAgree"><label class="form-check-label" for="rAgree">I accept the <a href="/terms.html" target="_blank" rel="noopener">terms</a> and the <a href="/privacy.html" target="_blank" rel="noopener">privacy policy</a>.</label></div></div>
+<div class="col-12"><button class="btn btn-primary w-100 btn-lg" id="regBtn" type="submit">Create account</button></div></form>
+<p class="text-center mt-3 mb-0">Already registered? <a href="/login.html">Log in</a></p></div></section>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+<script src="/assets/js/location.js"></script>
+<script src="/assets/js/pages/register.js"></script>
+</body>
+</html>

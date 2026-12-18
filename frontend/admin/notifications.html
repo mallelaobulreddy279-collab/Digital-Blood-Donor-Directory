@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manage Notifications | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="admin" data-role="admin" data-active="notifications">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<div class="page-title"><h1 class="h3">Manage notifications</h1><p class="text-muted mb-0">Send in-app announcements and read your own notifications.</p></div>
+<div class="row g-3 mb-3"><div class="col-lg-5"><div class="card-soft p-4"><h5 class="mb-3"><i class="fa-solid fa-bullhorn text-danger me-2"></i>Send an announcement</h5><form id="bcForm">
+<div class="mb-3"><label class="form-label" for="bcAud">Audience</label><select class="form-select" id="bcAud"><option value="all">All donors and recipients</option><option value="donors">Donors only</option><option value="recipients">Recipients only</option></select></div>
+<div class="mb-3"><label class="form-label" for="bcTitle">Title</label><input class="form-control" id="bcTitle" required maxlength="150"></div><div class="mb-3"><label class="form-label" for="bcMsg">Message</label><textarea class="form-control" id="bcMsg" rows="4" required maxlength="500"></textarea></div>
+<button class="btn btn-primary w-100" id="bcBtn" type="submit">Send notification</button><p class="small text-muted mt-2 mb-0">Delivered inside the platform only. No SMS or WhatsApp provider is connected.</p></form></div></div>
+<div class="col-lg-7"><div class="card-soft table-card"><div class="p-3 border-bottom"><h5 class="mb-0">Recent admin activity</h5></div><div class="p-2" id="actBody"></div></div></div></div>
+<h5 class="mb-2">My notifications</h5><div class="card-soft table-card"><div class="d-flex flex-wrap justify-content-between align-items-center gap-2 p-3 border-bottom">
+<div><strong>Unread:</strong> <span class="badge bg-danger" id="unreadCount">0</span></div>
+<div class="d-flex align-items-center gap-3"><div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" id="onlyUnread"><label class="form-check-label" for="onlyUnread">Unread only</label></div>
+<button class="btn btn-sm btn-outline-primary" id="markAll" type="button"><i class="fa-solid fa-check-double me-1"></i>Mark all as read</button></div></div>
+<div id="notifList"></div><div class="p-3" id="notifPager"></div></div>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+<script src="/assets/js/pages/notifications.js"></script>
+<script src="/assets/js/pages/admin-notifications.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manage Recipients | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="admin" data-role="admin" data-active="recipients">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<div class="page-title"><h1 class="h3">Manage recipients</h1></div>
+<div class="card-soft table-card"><form id="filters" class="p-3 border-bottom d-flex gap-2"><input class="form-control form-control-sm" id="fQ" placeholder="Search by name or email" aria-label="Search recipients"><button class="btn btn-sm btn-primary" type="submit">Search</button></form><div id="body"></div><div class="p-3" id="pager"></div></div>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+<script src="/assets/js/pages/admin-recipients.js"></script>
+</body>
+</html>

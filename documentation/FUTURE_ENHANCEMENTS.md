@@ -1,0 +1,11 @@
+# Future Enhancements
+- Real SMS / WhatsApp / email delivery through a configured provider (the notification table is already the single source of events).
+- Email/phone verification and password reset.
+- Persistent session store (`express-mysql-session`) and Redis-backed rate limiting for multi-server deployments.
+- Map view and GPS-based "nearest sector".
+- Blood-bank / hospital accounts that can record medical screening results themselves.
+- Donor appointment booking and reminders.
+- Multi-language UI (Telugu, Hindi).
+- Progressive Web App (offline, push notifications).
+- Admin audit export (PDF) and scheduled reports.
+- Docker Compose file (app + MySQL) and CI pipeline running `npm test`.

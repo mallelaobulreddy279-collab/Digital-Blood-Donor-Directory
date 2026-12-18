@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reports | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="admin" data-role="admin" data-active="reports">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<div class="page-title"><h1 class="h3">Reports & analytics</h1><p class="text-muted mb-0">All charts read live data from MySQL.</p></div>
+<div class="row g-3 mb-3"><div class="col-lg-6"><div class="card-soft p-3"><h6>Donors by blood group</h6><div class="chart-box sm"><canvas id="c1" role="img" aria-label="Donors by blood group"></canvas></div></div></div>
+<div class="col-lg-6"><div class="card-soft p-3"><h6>Requests by blood group</h6><div class="chart-box sm"><canvas id="c2" role="img" aria-label="Requests by blood group"></canvas></div></div></div>
+<div class="col-lg-4"><div class="card-soft p-3"><h6>Requests by status</h6><div class="chart-box sm"><canvas id="c3" role="img" aria-label="Requests by status"></canvas></div></div></div>
+<div class="col-lg-4"><div class="card-soft p-3"><h6>Requests by urgency</h6><div class="chart-box sm"><canvas id="c4" role="img" aria-label="Requests by urgency"></canvas></div></div></div>
+<div class="col-lg-4"><div class="card-soft p-3"><h6>Donor review status</h6><div class="chart-box sm"><canvas id="c6" role="img" aria-label="Donors by review status"></canvas></div></div></div>
+<div class="col-12"><div class="card-soft p-3"><h6>Registrations by month</h6><div class="chart-box sm"><canvas id="c5" role="img" aria-label="Registrations by month"></canvas></div></div></div></div>
+<div class="card-soft table-card"><div class="p-3 border-bottom d-flex justify-content-between align-items-center"><h5 class="mb-0">Sector-wise donor distribution</h5><button class="btn btn-sm btn-outline-primary" id="csvBtn" type="button"><i class="fa-solid fa-file-csv me-1"></i>Download CSV</button></div>
+<div class="table-responsive" style="max-height:420px"><table class="table table-sm table-hover"><thead><tr><th>City</th><th>Sector</th><th>Donors</th></tr></thead><tbody id="sectorTable"></tbody></table></div></div>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+<script src="/vendor/chartjs/chart.umd.js"></script>
+<script src="/assets/js/pages/admin-reports.js"></script>
+</body>
+</html>

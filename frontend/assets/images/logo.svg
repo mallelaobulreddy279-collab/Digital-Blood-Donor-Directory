@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Digital Blood Donor Directory logo">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5383b"/><stop offset="1" stop-color="#9d0208"/></linearGradient></defs>
+  <path d="M32 4C32 4 12 26 12 40a20 20 0 0 0 40 0C52 26 32 4 32 4z" fill="url(#g)"/>
+  <path d="M22 41a10 10 0 0 0 7 9" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".55"/>
+  <rect x="29" y="30" width="6" height="18" rx="1.5" fill="#fff"/><rect x="23" y="36" width="18" height="6" rx="1.5" fill="#fff"/>
+</svg>

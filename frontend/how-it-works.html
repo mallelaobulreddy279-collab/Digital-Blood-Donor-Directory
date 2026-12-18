@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How It Works | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="public" data-active="how">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<section class="page-header"><div class="container"><h1>How it works</h1><p>From registration to a safe connection</p></div></section>
+<section class="section"><div class="container"><div class="row g-4">
+<div class="col-md-6"><div class="card-soft p-4 h-100 d-flex gap-3"><div class="step-num">1</div><div><h5>Register an account</h5><p class="text-muted mb-0">Choose “Donor” or “Recipient”. Donors add their blood group, sector and optional last donation date.</p></div></div></div>
+<div class="col-md-6"><div class="card-soft p-4 h-100 d-flex gap-3"><div class="step-num">2</div><div><h5>Donor profile is reviewed</h5><p class="text-muted mb-0">New profiles start as <em>Under eligibility review</em>. An authorised reviewer can record a “Medically cleared” outcome after proper screening.</p></div></div></div>
+<div class="col-md-6"><div class="card-soft p-4 h-100 d-flex gap-3"><div class="step-num">3</div><div><h5>Search by sector</h5><p class="text-muted mb-0">Recipients choose blood group and State → District → City → Sector. Results are filtered on the server and only show masked names.</p></div></div></div>
+<div class="col-md-6"><div class="card-soft p-4 h-100 d-flex gap-3"><div class="step-num">4</div><div><h5>Request contact</h5><p class="text-muted mb-0">The recipient sends a contact request. The donor receives a notification and can approve or decline. Phone numbers are shared only after approval.</p></div></div></div>
+<div class="col-md-6"><div class="card-soft p-4 h-100 d-flex gap-3"><div class="step-num">5</div><div><h5>Post an emergency request</h5><p class="text-muted mb-0">Recipients describe the need (blood group, units, hospital, urgency). Matching donors in the sector are notified, and administrators can monitor the status.</p></div></div></div>
+<div class="col-md-6"><div class="card-soft p-4 h-100 d-flex gap-3"><div class="step-num">6</div><div><h5>Track and close</h5><p class="text-muted mb-0">Recipients mark requests fulfilled or cancelled. Donation history is kept for each donor and can be verified by an administrator.</p></div></div></div></div>
+<h3 class="mt-5">About the waiting-period rule</h3><div class="eligibility-box"><p class="mb-2">Donors whose last recorded donation is fewer than <strong>90 days</strong> ago are hidden from search automatically. This is an <strong>administrative filter</strong> inherited from the original project report.</p>
+<p class="mb-0">Reaching 90 days does <strong>not</strong> mean someone is medically fit. Only professional screening at a blood bank or hospital can decide that.</p></div>
+<h3 class="mt-5 mb-3">The five donor statuses</h3><div class="row g-3">
+<div class="col-md-4"><div class="card-soft p-3"><span class="badge-soft success mb-2"><i class="fa-solid fa-circle-check me-1"></i>Available for contact</span><p class="small text-muted mb-0">The donor is open to requests and is outside the waiting period.</p></div></div>
+<div class="col-md-4"><div class="card-soft p-3"><span class="badge-soft warning mb-2"><i class="fa-solid fa-clock me-1"></i>Temporarily unavailable</span><p class="small text-muted mb-0">The donor paused contact or donated recently.</p></div></div>
+<div class="col-md-4"><div class="card-soft p-3"><span class="badge-soft info mb-2"><i class="fa-solid fa-magnifying-glass me-1"></i>Under eligibility review</span><p class="small text-muted mb-0">The profile is new, changed or not yet reviewed. Not presented as cleared.</p></div></div>
+<div class="col-md-6"><div class="card-soft p-3"><span class="badge-soft success mb-2"><i class="fa-solid fa-shield-heart me-1"></i>Medically cleared</span><p class="small text-muted mb-0">Recorded by an authorised reviewer on a verified profile.</p></div></div>
+<div class="col-md-6"><div class="card-soft p-3"><span class="badge-soft danger mb-2"><i class="fa-solid fa-ban me-1"></i>Not eligible for contact</span><p class="small text-muted mb-0">Marked by a reviewer or the account is suspended.</p></div></div></div>
+<div class="text-center mt-5"><a class="btn btn-primary btn-lg" href="/search-donors.html">Try the donor search</a></div></div></section>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+</body>
+</html>

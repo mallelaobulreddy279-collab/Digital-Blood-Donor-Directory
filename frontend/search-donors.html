@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search Donors | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="public" data-active="search">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<section class="page-header"><div class="container"><h1>Search donors</h1><p>Filter by blood group and sector</p></div></section>
+<section class="section-grey py-4"><div class="container">
+<div class="card-soft p-3 p-md-4 mb-3"><form id="searchForm" class="row g-3 align-items-end">
+<div class="col-md-3"><label class="form-label" for="fBlood">Blood group</label><select class="form-select" id="fBlood"></select></div>
+<div class="col-md-3"><label class="form-label" for="fState">State</label><select class="form-select" id="fState"><option value="">Any state</option></select></div>
+<div class="col-md-3"><label class="form-label" for="fDistrict">District</label><select class="form-select" id="fDistrict" disabled><option value="">Select district</option></select></div>
+<div class="col-md-3"><label class="form-label" for="fCity">City</label><select class="form-select" id="fCity" disabled><option value="">Select city</option></select></div>
+<div class="col-md-3"><label class="form-label" for="fSector">Sector</label><select class="form-select" id="fSector" disabled><option value="">Select sector</option></select></div>
+<div class="col-md-3"><label class="form-label" for="fSort">Sort by</label><select class="form-select" id="fSort"><option value="verified">Verified first</option><option value="name">Name</option><option value="blood_group">Blood group</option><option value="last_donation">Last donation date</option><option value="newest">Newest</option></select></div>
+<div class="col-md-2"><label class="form-label" for="fOrder">Order</label><select class="form-select" id="fOrder"><option value="desc">Descending</option><option value="asc">Ascending</option></select></div>
+<div class="col-md-4 d-flex align-items-center"><div class="form-check"><input class="form-check-input" type="checkbox" id="fCleared"><label class="form-check-label" for="fCleared">Medically cleared only</label></div></div>
+<div class="col-12 d-flex gap-2"><button class="btn btn-primary px-4" type="submit"><i class="fa-solid fa-magnifying-glass me-2"></i>Search</button><button class="btn btn-outline-secondary" type="button" id="resetBtn"><i class="fa-solid fa-rotate-left me-2"></i>Reset</button></div></form></div>
+<div class="notice"><i class="fa-solid fa-circle-info"></i>Listing status is an administrative filter only. Final donation eligibility always requires professional medical screening.</div>
+<div class="d-flex justify-content-between align-items-center mt-3 mb-2"><h5 class="mb-0">Results</h5><span class="text-muted small" id="summary"></span></div>
+<div id="results"></div><div class="mt-4" id="pager"></div></div></section>
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+<div class="modal-header"><h5 class="modal-title" id="contactTitle">Request contact</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+<div class="modal-body"><p>Send a contact request to <strong id="contactName"></strong>. They will be notified and your request only reveals their phone number if they approve.</p>
+<label class="form-label" for="contactMsg">Message (optional)</label><textarea class="form-control" id="contactMsg" rows="3" maxlength="300" placeholder="e.g. We need 1 unit at the Area Hospital today."></textarea></div>
+<div class="modal-footer"><button class="btn btn-light" data-bs-dismiss="modal" type="button">Cancel</button><button class="btn btn-primary" id="contactSend" type="button">Send request</button></div></div></div></div>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+<script src="/assets/js/location.js"></script>
+<script src="/assets/js/pages/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Blood Request | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="recipient" data-role="recipient" data-active="create">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<div class="page-title"><h1 class="h3">New emergency blood request</h1><p class="text-muted mb-0">Matching donors in the sector (or city) are notified inside the platform.</p></div>
+<div class="card-soft p-4"><div class="alert alert-danger d-none" id="formError" role="alert"></div>
+<form id="reqForm" class="row g-3"><div class="col-md-4"><label class="form-label" for="qBlood">Required blood group</label><select class="form-select" id="qBlood" required></select></div>
+<div class="col-md-4"><label class="form-label" for="qUnits">Units required</label><input type="number" class="form-control" id="qUnits" min="1" max="10" value="1" required></div>
+<div class="col-md-4"><label class="form-label" for="qUrgency">Urgency</label><select class="form-select" id="qUrgency"><option value="normal">Normal</option><option value="urgent" selected>Urgent</option><option value="critical">Critical</option></select></div>
+<div class="col-12"><label class="form-label" for="qHospital">Hospital name</label><input class="form-control" id="qHospital" required maxlength="150"></div>
+<div class="col-md-6"><label class="form-label" for="qState">State</label><select class="form-select" id="qState" required><option value="">Loading…</option></select></div>
+<div class="col-md-6"><label class="form-label" for="qDistrict">District</label><select class="form-select" id="qDistrict" required disabled><option value="">Select district</option></select></div>
+<div class="col-md-6"><label class="form-label" for="qCity">City</label><select class="form-select" id="qCity" required disabled><option value="">Select city</option></select></div>
+<div class="col-md-6"><label class="form-label" for="qSector">Sector / neighbourhood</label><select class="form-select" id="qSector" required disabled><option value="">Select sector</option></select></div>
+<div class="col-12"><label class="form-label" for="qInfo">Additional information <span class="text-muted fw-normal">(optional)</span></label><textarea class="form-control" id="qInfo" rows="3" maxlength="500" placeholder="Patient condition, ward, best time to reach, etc. Do not enter your phone number here."></textarea></div>
+<div class="col-12"><div class="notice"><i class="fa-solid fa-circle-info"></i>Your identity and phone number are not shown to donors. Donors who agree to help share their own contact with you.</div></div>
+<div class="col-12"><button class="btn btn-primary btn-lg" id="reqBtn" type="submit"><i class="fa-solid fa-paper-plane me-2"></i>Submit request</button></div></form></div>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+<script src="/assets/js/location.js"></script>
+<script src="/assets/js/pages/create-request.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "digital-blood-donor-directory-backend",
+  "private": true,
+  "description": "Backend folder. Dependencies are installed once from the project root (npm install).",
+  "main": "server.js"
+}

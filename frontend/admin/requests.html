@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blood Requests | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="admin" data-role="admin" data-active="requests">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<div class="page-title"><h1 class="h3">Blood requests</h1><p class="text-muted mb-0">Monitor emergency requests and change their status.</p></div>
+<div class="card-soft table-card"><div class="p-3 border-bottom row g-2"><div class="col-md-3"><label class="form-label small mb-1" for="fStatus">Status</label><select class="form-select form-select-sm" id="fStatus"><option value="">All</option><option value="pending">Pending</option><option value="under_review">Under review</option><option value="active">Active</option><option value="fulfilled">Fulfilled</option><option value="cancelled">Cancelled</option></select></div>
+<div class="col-md-3"><label class="form-label small mb-1" for="fBlood">Blood group</label><select class="form-select form-select-sm" id="fBlood"></select></div>
+<div class="col-md-3"><label class="form-label small mb-1" for="fUrgency">Urgency</label><select class="form-select form-select-sm" id="fUrgency"><option value="">All</option><option value="normal">Normal</option><option value="urgent">Urgent</option><option value="critical">Critical</option></select></div></div>
+<div id="body"></div><div class="p-3" id="pager"></div></div>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+<script src="/assets/js/pages/admin-requests.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manage Cities | Digital Blood Donor Directory</title>
+<meta name="description" content="Find blood donors by blood group and sector. The Digital Blood Donor Directory connects donors and recipients while protecting privacy.">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+<link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body data-layout="admin" data-role="admin" data-active="cities">
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+<div class="page-title"><h1 class="h3">Manage cities</h1><p class="text-muted mb-0">The State → District → City hierarchy shown in every dropdown comes from this table.</p></div>
+<div class="row g-3"><div class="col-lg-4"><div class="card-soft p-4"><h5 class="mb-3">Add a city</h5><form id="cityForm"><div class="mb-3"><label class="form-label" for="cName">City name</label><input class="form-control" id="cName" required maxlength="80"></div>
+<div class="mb-3"><label class="form-label" for="cDistrict">District</label><input class="form-control" id="cDistrict" required maxlength="80"></div><div class="mb-3"><label class="form-label" for="cState">State</label><input class="form-control" id="cState" required maxlength="80"></div>
+<button class="btn btn-primary w-100" id="addBtn" type="submit">Add city</button></form></div></div>
+<div class="col-lg-8"><div class="card-soft table-card"><div id="body"></div></div></div></div>
+</main>
+<script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/layout.js"></script>
+<script src="/assets/js/pages/admin-cities.js"></script>
+</body>
+</html>
